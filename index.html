@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Any3D: privacy policy and licenses</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1d1f23; }
+  h1 { font-size: 30px; margin-bottom: 4px; } h2 { margin-top: 40px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .muted { color: #666; } a { color: #2a5bd7; } li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<h1>Any3D</h1>
+<p class="muted">Media player and web browser for Meta Quest. Last updated: 9 December 2026.</p>
+<p><a href="#privacy">Privacy policy</a> · <a href="#licenses">Open-source licenses</a> · <a href="#source">Source code offer</a> · <a href="#contact">Contact</a></p>
+
+<h2 id="privacy">Privacy policy</h2>
+<p>Any3D does not collect, sell or share your personal data. The app has no accounts, no advertising and no analytics.</p>
+<ul>
+  <li><b>Your videos and photos</b> are read from your headset storage only when you open them. They are processed on the headset (including 2D-to-3D conversion) and are never uploaded.</li>
+  <li><b>Web browsing</b>: the built-in browser connects directly to the websites you visit. Those sites may collect data under their own privacy policies. Your history, bookmarks, cookies and cache are stored only on your headset. You can clear them in Settings &gt; Browser &gt; Browsing data.</li>
+  <li><b>Settings</b> are stored only on your headset.</li>
+  <li><b>Purchase check</b>: when the app starts, it asks the Meta Horizon platform whether your account owns the app. This is handled by Meta under the <a href="https://www.meta.com/legal/privacy-policy/">Meta Privacy Policy</a>; Any3D does not receive your account details.</li>
+</ul>
+<p><b>Permissions</b>: Internet (browser and purchase check), network state, and media/storage read access (to play your own files).</p>
+<p><b>Children</b>: Any3D is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+<p><b>Deleting data</b>: uninstalling the app removes all data it stored on your headset.</p>
+<p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+<h2 id="licenses">Open-source licenses</h2>
+<p>Any3D uses these open-source components and models. The same list and full texts are in the app under Settings &gt; General &gt; About.</p>
+<ul>
+  <li>Godot Engine: MIT License (<a href="licenses/Godot-MIT.txt">text</a>)</li>
+  <li>Godot OpenXR Vendors plugin: MIT License (<a href="licenses/OpenXR-Vendors-MIT.txt">text</a>)</li>
+  <li>AndroidX Media3 (ExoPlayer): Apache License 2.0 (<a href="licenses/Apache-2.0.txt">text</a>)</li>
+  <li>Google LiteRT: Apache License 2.0</li>
+  <li>Kotlin standard library: Apache License 2.0</li>
+  <li>Depth Anything V2 Small and Video Depth Anything Small (depth models): Apache License 2.0</li>
+  <li>MiDaS (depth model): MIT License (<a href="licenses/MiDaS-MIT.txt">text</a>)</li>
+  <li>FFmpeg audio decoders, via the Jellyfin Media3 FFmpeg extension 1.9.0+1: GNU LGPL 2.1 or later (<a href="licenses/LGPL-2.1.txt">text</a>)</li>
+  <li>Cinema room textures and night sky: Poly Haven, CC0</li>
+  <li>Meta Horizon Platform SDK: Meta Platform Technologies SDK License</li>
+</ul>
+
+<h2 id="source">Source code offer (LGPL)</h2>
+<p>The FFmpeg audio decoders are used unmodified, as a separate library (<code>libffmpegJNI.so</code>) that can be rebuilt and replaced. Their source code is available at
+<a href="https://github.com/jellyfin/jellyfin-androidx-media">github.com/jellyfin/jellyfin-androidx-media</a> (version 1.9.0+1) and <a href="https://ffmpeg.org">ffmpeg.org</a>.
+For at least three years from the last time we distribute Any3D, we will also send a copy of that source code on request, for no more than the cost of sending it. Use the contact below.</p>
+
+<h2 id="contact">Contact</h2>
+<p>Questions about privacy or licenses: <a href="mailto:saiteja.talari@gmail.com">saiteja.talari@gmail.com</a></p>
+</body>
+</html>
